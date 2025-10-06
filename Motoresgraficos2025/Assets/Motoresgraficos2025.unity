@@ -413,6 +413,7 @@ GameObject:
   - component: {fileID: 572536777}
   - component: {fileID: 572536780}
   - component: {fileID: 572536781}
+  - component: {fileID: 572536782}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -527,6 +528,29 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   flapForce: 5
   forwardSpeed: 5
+--- !u!136 &572536782
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 572536775}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.5
+  m_Height: 2
+  m_Direction: 1
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &778339949
 GameObject:
   m_ObjectHideFlags: 0
@@ -1156,7 +1180,7 @@ Transform:
   m_GameObject: {fileID: 1595617394}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.26, y: 0.086, z: 0.452}
+  m_LocalPosition: {x: 0.02, y: 0.48, z: 0.452}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

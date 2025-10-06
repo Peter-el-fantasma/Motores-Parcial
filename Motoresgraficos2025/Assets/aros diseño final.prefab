@@ -64,6 +64,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: "aros dise\xF1o final"
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a3d062e4f35e6bd49a42f4140002fc90, type: 3}
+      propertyPath: m_TagString
+      value: Ring
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -71,6 +75,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a3d062e4f35e6bd49a42f4140002fc90, type: 3}
       insertIndex: -1
       addedObject: {fileID: -4390726911917549523}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a3d062e4f35e6bd49a42f4140002fc90, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7519775403011156933}
   m_SourcePrefab: {fileID: 100100000, guid: a3d062e4f35e6bd49a42f4140002fc90, type: 3}
 --- !u!1 &9167742579171229508 stripped
 GameObject:
@@ -92,10 +99,22 @@ MeshCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 1
+  m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -2124705421725058983, guid: a3d062e4f35e6bd49a42f4140002fc90, type: 3}
+--- !u!114 &7519775403011156933
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9167742579171229508}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d51b8d5ac6622594192893a4d7574baa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
